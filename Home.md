@@ -1,2 +1,2 @@
 Master's degree project
-[http://www.st.fmph.uniba.sk/~stefanak7/Diplomovka/](project website)
+[project website](http://www.st.fmph.uniba.sk/~stefanak7/Diplomovka/)
